@@ -246,3 +246,5 @@ En `app.Main` demuestra un flujo simple (sin menú complejo):
 - Creación y manejo de excepciones propias
 - CSV integrado (lectura + conversión + exportación)
 
+#   p r o b a n d o  
+ 
